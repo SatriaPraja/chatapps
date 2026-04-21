@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1056806003285",
+    "project_id": "chatapp-246bb",
+    "storage_bucket": "chatapp-246bb.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1056806003285:android:c93c8e6031dfd93015aadc",
+        "android_client_info": {
+          "package_name": "com.example.chatapps"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCm2FZZmNP9KQ2rIzgy7fK_gn1n7cgWv7I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
